@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>자기소개</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="top-bar">
+    <div class="top-bar-inner">
+      <div class="brand">
+        <span class="brand-mark" aria-hidden="true">
+          <span class="brand-mark-red"></span>
+          <span class="brand-mark-orange"></span>
+        </span>
+        <span class="brand-text">PROFILE</span>
+      </div>
+      <nav class="top-nav" aria-label="섹션">
+        <a href="#basic">기본 정보</a>
+        <a href="#hobby">취미</a>
+        <a href="#color">색깔</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <p class="hero-label">SELF INTRODUCTION</p>
+      <h1 id="name" class="hero-name">Loading...</h1>
+      <div class="hero-divider" aria-hidden="true"></div>
+      <p id="intro" class="hero-tagline"></p>
+    </section>
+
+    <section id="basic" class="card" aria-labelledby="basic-title">
+      <div class="card-header">
+        <span class="card-index">01</span>
+        <h2 id="basic-title" class="card-title">기본 정보</h2>
+      </div>
+      <dl class="info-grid">
+        <div class="info-row">
+          <dt>이름</dt>
+          <dd id="info-name">-</dd>
+        </div>
+        <div class="info-row">
+          <dt>나이</dt>
+          <dd id="info-age">-</dd>
+        </div>
+        <div class="info-row">
+          <dt>직업</dt>
+          <dd id="info-job">-</dd>
+        </div>
+      </dl>
+    </section>
+
+    <section id="hobby" class="card" aria-labelledby="hobby-title">
+      <div class="card-header">
+        <span class="card-index">02</span>
+        <h2 id="hobby-title" class="card-title">취미</h2>
+      </div>
+      <ul id="hobby-list" class="hobby-list"></ul>
+    </section>
+
+    <section id="color" class="card" aria-labelledby="color-title">
+      <div class="card-header">
+        <span class="card-index">03</span>
+        <h2 id="color-title" class="card-title">좋아하는 색깔</h2>
+      </div>
+      <div class="color-display">
+        <div id="color-box" class="color-box" aria-hidden="true"></div>
+        <div class="color-meta">
+          <span id="color-name" class="color-name">-</span>
+          <span id="color-hex" class="color-hex"></span>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <p>© 2026 PROFILE · Self Introduction Page</p>
+    </footer>
+  </main>
+
+  <!-- data/person_information.md 임베드본 (file:// 더블클릭 실행 지원용) -->
+  <script type="text/markdown" id="embedded-person-data">
+# 기본 정보
+## 이름: <류승범>
+## 나이: <45>
+## 직업: <마법사>
+
+# 취미
+## 취미 1: <마법 공격>
+## 취미 2: <마법 연구>
+
+# 한 줄 소개
+## <악마를 처치하는 마법사>
+
+# 좋아하는 색깔
+## <붉은색>
+  </script>
+
+  <script src="script.js"></script>
+</body>
+</html>
